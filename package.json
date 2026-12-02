@@ -1,0 +1,1 @@
+{"description":"Exact nonogram solver for make.fun: automaton-DP line solving with incremental propagation and deterministic backtracking search.","license":"MIT","main":"main.ts","name":"nonogram-solver-01-run-20261202-entry","scripts":{"solve":"node main.ts"},"type":"module","version":"1.0.0"}
